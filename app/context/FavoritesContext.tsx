@@ -1,4 +1,3 @@
-// context/FavoritesContext.tsx
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import React, {
   createContext,
@@ -22,7 +21,6 @@ const STORAGE_KEY = "@favorites_contacts";
 export const FavoritesProvider = ({ children }: { children: ReactNode }) => {
   const [favorites, setFavorites] = useState<string[]>([]);
 
-  // ładowanie z AsyncStorage przy starcie
   useEffect(() => {
     AsyncStorage.getItem(STORAGE_KEY)
       .then((data) => {
@@ -31,7 +29,6 @@ export const FavoritesProvider = ({ children }: { children: ReactNode }) => {
       .catch((err) => console.error("Failed to load favorites:", err));
   }, []);
 
-  // zapisywanie do AsyncStorage przy każdej zmianie
   useEffect(() => {
     AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(favorites)).catch((err) =>
       console.error("Failed to save favorites:", err)

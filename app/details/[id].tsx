@@ -47,6 +47,7 @@ const styles = StyleSheet.create({
   name: { fontSize: 24, fontWeight: "bold", marginBottom: 10 },
   favBtn: {
     marginTop: 20,
+    marginBottom: 20,
     padding: 12,
     backgroundColor: "#333",
     borderRadius: 8,
