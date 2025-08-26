@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Ada Lovelace",
+    "phone": "+44 000 111",
+    "email": "ada@example.com"
+  },
+  {
+    "id": "2",
+    "name": "Grace Hopper",
+    "phone": "+1 555 222",
+    "email": "grace@example.com"
+  },
+  {
+    "id": "3",
+    "name": "Alan Turing",
+    "phone": "+44 333 444",
+    "email": "alan@example.com"
+  },
+  {
+    "id": "4",
+    "name": "Katherine Johnson",
+    "phone": "+1 555 999",
+    "email": "katherine@example.com"
+  }
+]
